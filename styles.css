@@ -1,0 +1,240 @@
+/* Солнечный дом — демонстрационная страница интернет-магазина */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #2f7d4f;
+  --green-dark: #245f3d;
+  --bg: #faf9f6;
+  --card: #ffffff;
+  --text: #2b2b2b;
+  --muted: #6b6b6b;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+  color: var(--green-dark);
+}
+
+/* Шапка */
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #e8e6e1;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--text);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-mark {
+  background: var(--green);
+  color: #fff;
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 0.95rem;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--muted);
+}
+
+.nav a:hover {
+  color: var(--green);
+}
+
+/* Баннер */
+.hero {
+  background: linear-gradient(135deg, #e8f5ec, #f6fbef);
+  padding: 56px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--green-dark);
+}
+
+.hero p {
+  max-width: 520px;
+  margin: 0 auto 22px;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: var(--green-dark);
+}
+
+/* Каталог */
+.catalog {
+  padding: 48px 16px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #eceae5;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-art {
+  height: 110px;
+  background: linear-gradient(135deg, var(--c1), var(--c2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+  padding: 14px 14px 4px;
+}
+
+.card-text {
+  padding: 0 14px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  flex-grow: 1;
+}
+
+.card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 16px;
+}
+
+.price {
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.btn-small {
+  background: var(--green);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.btn-small:hover {
+  background: var(--green-dark);
+}
+
+/* Доставка */
+.delivery {
+  padding: 8px 16px 40px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature {
+  background: var(--card);
+  border: 1px solid #eceae5;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.feature-ico {
+  font-size: 2rem;
+}
+
+.feature h3 {
+  margin: 8px 0 6px;
+  font-size: 1rem;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Контакты и подвал */
+.contacts {
+  padding: 8px 16px 48px;
+}
+
+.contact-link a {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.footer {
+  background: #ffffff;
+  border-top: 1px solid #e8e6e1;
+  padding: 18px 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  .nav a {
+    margin-left: 12px;
+    font-size: 0.9rem;
+  }
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+}
